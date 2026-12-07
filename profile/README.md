@@ -1,31 +1,53 @@
-# 🚀 Curso Completo de Git e GitHub - Básico ao Avançado
+# Git e GitHub — Do Básico ao Avançado
 
-Bem-vindo à organização oficial dos repositórios práticos desenvolvidos durante o curso de **Git e GitHub**!
+Organização criada para reunir meus estudos, exercícios e práticas realizados durante o curso **Domine Git e GitHub — Básico ao Avançado**, da Udemy.
 
----
+## Sobre o curso
 
-## 📌 Sobre o Curso
 - **Plataforma:** Udemy
 - **Instrutor:** Yuri Marcon
-- **Carga Horária:** 4.5 horas
-- **Total de Repositórios:** 8 repositórios práticos
+- **Conteúdo:** 8 seções
+- **Total:** 77 aulas
+- **Duração aproximada:** 4h44
 
----
+## Conteúdo programático
 
-## 📜 Certificação Oficial
-Podes consultar a certificação das duas formas abaixo:
+| Seção | Conteúdo | Aulas |
+|---|---|---:|
+| 1 | Introdução | 3 |
+| 2 | Começando com Git | 23 |
+| 3 | GitHub | 17 |
+| 4 | Tags | 4 |
+| 5 | Git Flow | 8 |
+| 6 | Mergulhando no Git | 3 |
+| 7 | Husky | 3 |
+| 8 | Projeto Auto-git | 16 |
 
-📄 **[Visualizar Certificado em PDF no GitHub](https://github.com/curso-com-certificado-git/.github/blob/main/Curso%20completo%20de%20Git%20e%20GitHub%20do%20B%C3%A1sico%20ao%20Avan%C3%A7ado.pdf)**  
-🔗 **[Verificação Oficial na Plataforma Udemy](https://www.udemy.com/certificate/UC-683f3b15-4544-4bea-b1c5-c419e214947e/)**
+## Competências praticadas
 
----
+- Fundamentos e configuração do Git.
+- Controle de versão e gerenciamento de histórico.
+- Criação e gerenciamento de repositórios.
+- Clonagem utilizando HTTPS e SSH.
+- Branches, commits, merges e tags.
+- Resolução de conflitos.
+- Pull Requests e colaboração em projetos.
+- Git Flow e organização do trabalho em equipe.
+- GitHub Wiki e Gist.
+- Husky e automação de processos.
+- Desenvolvimento do projeto prático Auto-git.
 
-## 🛠️ Conteúdos e Conceitos Praticados
-- **Fundamentos:** Commits, Branches, Merges, Stash, Checkout, Rebase
-- **GitHub Avançado:** Pull Requests, Issues, Actions, GitHub Pages, Organizações
-- **Fluxos de Trabalho:** Gitflow, Resolução de Conflitos e Boas Práticas
+## Repositórios da organização
 
----
+Este espaço reúne os exercícios e projetos desenvolvidos durante os estudos.
 
-## 📂 Repositórios da Organização
-Confira os 8 repositórios abaixo para ver os exercícios, automações e práticas realizadas durante as aulas!
+- [Curso completo de Git e GitHub](https://github.com/curso-com-certificado-git/curso-completo-git-github-Udemy)
+- [Projeto 1](https://github.com/curso-com-certificado-git/projeto1)
+- [Small Project](https://github.com/curso-com-certificado-git/small-project)
+- [First Project](https://github.com/curso-com-certificado-git/first-project)
+
+## Certificação
+
+Curso concluído com certificado emitido pela Udemy.
+
+**Objetivo desta organização:** registrar a evolução prática no uso do Git e GitHub, ferramentas fundamentais para versionamento, organização e colaboração no desenvolvimento de software.
